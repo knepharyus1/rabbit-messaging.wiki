@@ -1,0 +1,4 @@
+- commons-lang-2.6.jar
+- amqp-client-3.5.4.jar
+- commons-logging-1.1.1.jar
+- commons-configuration-1.9.jar
