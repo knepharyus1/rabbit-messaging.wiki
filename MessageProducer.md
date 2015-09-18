@@ -1,16 +1,17 @@
-import java.io.IOException;
-import java.util.concurrent.TimeoutException;
+     import java.io.IOException;
 
-import org.apache.commons.configuration.ConfigurationException;
+     import java.util.concurrent.TimeoutException;
 
-import knepharyus1.messaging.rabbitmq.client.Producer;
+     import org.apache.commons.configuration.ConfigurationException;
 
-public class MessageProducer {
+     import knepharyus1.messaging.rabbitmq.client.Producer;
+
+     public class MessageProducer {
 	
-	public static void main(String[] args) throws ConfigurationException, IOException, TimeoutException {
+     	public static void main(String[] args) throws ConfigurationException, IOException, TimeoutException {
 		Producer producer = new Producer("/path/to/MessageHandlerConfig.xml");
 		producer.floodQueue(args[0], 100);
 				
 	}
 
-}
+     }
